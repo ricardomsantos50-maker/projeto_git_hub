@@ -28,6 +28,7 @@
     {"id":{"name":"criar repositorio","path":"notes/criar repositorio/criar repositorio.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_enemi","path":"sprites/spr_enemi/spr_enemi.yy",},},
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
   ],
   "resourceType":"GMProject",
