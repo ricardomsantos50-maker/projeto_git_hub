@@ -1,0 +1,7 @@
+# Game Maker arquivos temporários
+[Oo]ptions/main/inherited/
+[Oo]ptions/canvas/inherited/
+.local/
+.cache/
+config.ini
+/scripts/shd_*.shader
