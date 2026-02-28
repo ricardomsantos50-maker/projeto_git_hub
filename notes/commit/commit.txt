@@ -1,0 +1,3 @@
+Para salva modificações que você gostou e pretende ficar,
+deve ir no GitHub local no canto inferior 
+esquerdo e fazer o commit

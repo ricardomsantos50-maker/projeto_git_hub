@@ -1,0 +1,2 @@
+Para criar o repositorio deve entrar no GitHub local,
+e criar um repositorio com o mesmo nome do jogo
